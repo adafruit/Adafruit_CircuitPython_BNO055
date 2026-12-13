@@ -398,9 +398,6 @@ class BNO055:
         self.mode = last_mode
         time.sleep(0.01)
 
-    use_external_crystal = external_crystal
-    """Alias of :attr:`external_crystal`, kept for existing code."""
-
     @property
     def temperature(self) -> int:
         """Measures the temperature of the chip in degrees Celsius."""
