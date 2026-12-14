@@ -390,7 +390,7 @@ class BNO055:
         return value == 0x80
 
     @external_crystal.setter
-    def use_external_crystal(self, value: bool) -> None:
+    def external_crystal(self, value: bool) -> None:
         last_mode = self.mode
         self.mode = CONFIG_MODE
         self._write_register(_PAGE_REGISTER, 0x00)
